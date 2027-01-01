@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Bitácora de ejercicios, herramientas, lenguajes de programación y habilidades aprendidas."
+    />
+    <title>Bitácora de ejercicios | code-sandbox</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <header class="page-header">
+      <p class="eyebrow">CODE-SANDBOX · PORTAFOLIO</p>
+      <h1>🔖 Bitácora de ejercicios</h1>
+      <p class="intro">
+        Un registro de lo que construyo, las herramientas que exploro y las habilidades
+        que voy aprendiendo.
+      </p>
+    </header>
+
+    <main>
+      <section class="panel" aria-labelledby="add-title">
+        <h2 id="add-title">Registrar un ejercicio</h2>
+        <form id="exercise-form">
+          <label>
+            Nombre del ejercicio
+            <input name="title" required maxlength="120" autocomplete="off" />
+          </label>
+          <label>
+            Enlace
+            <input
+              name="url"
+              required
+              inputmode="url"
+              autocomplete="url"
+              placeholder="https://github.com/..."
+            />
+          </label>
+          <label>
+            Herramientas y tecnologías
+            <input name="tools" required placeholder="Python, GitHub Codespaces" />
+            <span class="field-hint">Separa cada elemento con una coma.</span>
+          </label>
+          <label>
+            Lenguajes de programación
+            <input name="languages" required placeholder="Python, JavaScript" />
+          </label>
+          <label>
+            Habilidades aprendidas
+            <textarea name="skills" required rows="3" placeholder="Lógica, APIs REST"></textarea>
+          </label>
+          <button type="submit">Guardar ejercicio</button>
+        </form>
+        <p id="status" class="status" role="status" aria-live="polite" hidden></p>
+      </section>
+
+      <section class="entries" aria-labelledby="entries-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">EN ORDEN DE IMPORTANCIA</p>
+            <h2 id="entries-title">Mis ejercicios</h2>
+          </div>
+          <span id="entry-count" class="count"></span>
+        </div>
+        <p id="empty-state" class="empty" hidden>Aún no hay ejercicios. Agrega el primero en el formulario.</p>
+        <ol id="exercise-list" class="exercise-list" aria-label="Ejercicios guardados"></ol>
+      </section>
+    </main>
+
+    <footer>Los cambios se guardan en el repositorio local; usa git push para compartirlos en GitHub.</footer>
+  </body>
+</html>

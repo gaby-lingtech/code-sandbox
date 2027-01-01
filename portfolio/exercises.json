@@ -1,0 +1,69 @@
+[
+  {
+    "id": "travel-weather-planner",
+    "title": "FreeCodeCamp: Travel Weather Planner",
+    "url": "https://github.com/gaby-lingtech/code-sandbox/blob/3a2cbb02627319f1dabd383a4932fd6aa4a8c01b/free-code-camp/travel_weather_planner.py",
+    "tools": [
+      "FreeCodeCamp",
+      "Python 3"
+    ],
+    "languages": [
+      "Python"
+    ],
+    "skills": [
+      "Lógica booleana",
+      "Condicionales if/elif/else",
+      "Elegir transporte según distancia y clima"
+    ]
+  },
+  {
+    "id": "multi-tier-copilot",
+    "title": "Build and test a multi-tier application with GitHub Copilot",
+    "url": "https://github.com/gaby-lingtech/skills-build-applications-w-copilot-agent-mode",
+    "tools": [
+      "GitHub Codespaces",
+      "Copilot Agent Mode",
+      "npm",
+      "GitHub Actions",
+      "React",
+      "Express",
+      "MongoDB/Mongoose"
+    ],
+    "languages": [
+      "TypeScript",
+      "JavaScript",
+      "TSX"
+    ],
+    "skills": [
+      "Arquitectura multicapa",
+      "Desarrollo guiado por pruebas",
+      "Diseño de APIs REST",
+      "Modelado de datos",
+      "Integración frontend/backend"
+    ]
+  },
+  {
+    "id": "idea-to-merge",
+    "title": "Idea to Merge with the Copilot App",
+    "url": "https://github.com/gaby-lingtech/skills-idea-to-merge-with-the-copilot-app",
+    "tools": [
+      "GitHub Copilot App",
+      "GitHub Issues",
+      "Ramas y pull requests",
+      "GitHub Actions",
+      "Astro"
+    ],
+    "languages": [
+      "TypeScript",
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "skills": [
+      "Convertir una idea en un plan",
+      "Colaborar con un agente de programación",
+      "Revisar cambios",
+      "Completar el flujo de pull request"
+    ]
+  }
+]
